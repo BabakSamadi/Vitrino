@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -73,3 +74,7 @@ export default defineConfig([
 ])
 
 ```
+=======
+# Vitrino
+Vitrino — Modern e-commerce web application built with ASP.NET Core and React + TypeScript.
+>>>>>>> 671ce5fd2732b08d0f010e0bf59be159ce8e64d4
